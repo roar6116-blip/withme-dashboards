@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "schema_note": "6ブランド店舗単位の集計（広告露出単位）",
-  "generated_at": "2026-11-30T23:51:16.660Z",
+  "generated_at": "2026-12-01T13:27:36.667Z",
   "data_sources": {
     "google": "Places API Text Search（毎時自動取得、実際の反映は数時間おき）",
     "hpb": "前回値を継承（今回の自動取得は失敗）",
@@ -119,7 +119,7 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJrw9otUMrGmARJgKg8v6_kF8",
         "review_count": 221,
         "rating": 4.9,
-        "new_reviews_this_month": 2,
+        "new_reviews_this_month": 0,
         "place_id": "ChIJrw9otUMrGmARJgKg8v6_kF8"
       },
       "monthly_trend": [
@@ -199,8 +199,8 @@
         "weighted_rating": 4.82,
         "blog_count_total": 530,
         "blog_count_this_month": 27,
-        "new_reviews_this_month": 27,
-        "new_reviews_30d": 27,
+        "new_reviews_this_month": 25,
+        "new_reviews_30d": 25,
         "new_blogs_30d": 27
       },
       "score": 82,
@@ -228,7 +228,7 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJjy9pyNH3G2ARbUkCUHJGYP0",
         "review_count": 181,
         "rating": 4.9,
-        "new_reviews_this_month": 9,
+        "new_reviews_this_month": 0,
         "place_id": "ChIJjy9pyNH3G2ARbUkCUHJGYP0"
       },
       "monthly_trend": [
@@ -323,8 +323,8 @@
         "weighted_rating": 4.81,
         "blog_count_total": 570,
         "blog_count_this_month": 27,
-        "new_reviews_this_month": 26,
-        "new_reviews_30d": 26,
+        "new_reviews_this_month": 17,
+        "new_reviews_30d": 17,
         "new_blogs_30d": 27
       },
       "score": 65,
@@ -352,7 +352,7 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJp8kWlv_3G2ARObteUfTXtKM",
         "review_count": 112,
         "rating": 5,
-        "new_reviews_this_month": 6,
+        "new_reviews_this_month": 0,
         "place_id": "ChIJp8kWlv_3G2ARObteUfTXtKM"
       },
       "monthly_trend": [
@@ -426,8 +426,8 @@
         "weighted_rating": 4.89,
         "blog_count_total": 308,
         "blog_count_this_month": 28,
-        "new_reviews_this_month": 21,
-        "new_reviews_30d": 21,
+        "new_reviews_this_month": 15,
+        "new_reviews_30d": 15,
         "new_blogs_30d": 28
       },
       "score": 55,
@@ -651,8 +651,8 @@
   ],
   "company_totals": {
     "total_reviews": 3104,
-    "total_new_this_month": 120,
-    "total_new_30d": 120,
+    "total_new_this_month": 103,
+    "total_new_30d": 103,
     "total_blogs_30d": 138,
     "average_rating": 4.86,
     "total_blog_this_month": 138,
