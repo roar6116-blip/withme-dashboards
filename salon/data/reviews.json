@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0.0",
   "schema_note": "6ブランド店舗単位の集計（広告露出単位）",
-  "generated_at": "2026-12-07T03:55:25.314Z",
+  "generated_at": "2026-12-07T09:13:48.799Z",
   "data_sources": {
-    "google": "Places API Text Search（毎時自動取得、実際の反映は数時間おき）",
-    "hpb": "前回値を継承（今回の自動取得は失敗）",
-    "blog": "前回値を継承",
+    "google": "前回値を継承（今回の自動取得は失敗）",
+    "hpb": "HPB公式ページ自動取得（毎日）／最終取得: 2026-12-07 09:13 UTC",
+    "blog": "HPBブログ一覧ページから自動集計（毎日）",
     "note": "GBP公式API(Google Business Profile API)は2026-05に申請したが却下。Places APIで代替運用中のため件数・評価のみ取得可能（口コミ本文・返信状況は取得不可）"
   },
   "stores": [
@@ -19,10 +19,10 @@
         "url": "https://beauty.hotpepper.jp/kr/slnH000530271/",
         "review_count": 644,
         "rating": 4.9,
-        "blog_count_total": 593,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 5,
-        "new_reviews_30d": 32,
+        "blog_count_total": 594,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 7,
+        "new_reviews_30d": 33,
         "new_blogs_30d": 27,
         "available": true
       },
@@ -31,13 +31,12 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJr4DRCWj3G2AR-ZL9_5Qrds0",
         "review_count": 405,
         "rating": 4.9,
-        "new_reviews_this_month": 0,
-        "place_id": "ChIJr4DRCWj3G2AR-ZL9_5Qrds0"
+        "new_reviews_this_month": 0
       },
       "monthly_trend": [
         {
           "month": "2026-09",
-          "count": 39
+          "count": 37
         },
         {
           "month": "2026-10",
@@ -49,25 +48,25 @@
         },
         {
           "month": "2026-12",
-          "count": 5
+          "count": 7
         }
       ],
       "period_summary": {
         "p7": {
-          "reviews": 5,
+          "reviews": 7,
           "blogs": 6
         },
         "p30": {
-          "reviews": 32,
+          "reviews": 33,
           "blogs": 27
         },
         "p60": {
-          "reviews": 76,
+          "reviews": 78,
           "blogs": 54
         },
         "p90": {
-          "reviews": 113,
-          "blogs": 78
+          "reviews": 114,
+          "blogs": 79
         },
         "p180": {
           "reviews": 120,
@@ -80,24 +79,24 @@
       },
       "monthly_reviews": {
         "2026-10": 39,
-        "2026-12": 5,
+        "2026-12": 7,
         "2026-11": 37,
-        "2026-09": 39
+        "2026-09": 37
       },
       "monthly_blogs": {
-        "2026-12": 5,
+        "2026-12": 6,
         "2026-11": 28,
         "2026-10": 28,
         "2026-09": 23,
-        "2026-08": 16
+        "2026-08": 15
       },
       "totals": {
         "review_count": 1049,
         "weighted_rating": 4.9,
-        "blog_count_total": 593,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 5,
-        "new_reviews_30d": 32,
+        "blog_count_total": 594,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 7,
+        "new_reviews_30d": 33,
         "new_blogs_30d": 27
       },
       "score": 97,
@@ -111,30 +110,25 @@
       "hpb": {
         "salon_name": "TouchMe富士店",
         "url": "https://beauty.hotpepper.jp/kr/slnH000584577/",
-        "review_count": 596,
+        "review_count": 595,
         "rating": 4.79,
-        "blog_count_total": 535,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 2,
-        "new_reviews_30d": 20,
+        "blog_count_total": 536,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 3,
+        "new_reviews_30d": 21,
         "new_blogs_30d": 27,
         "available": true
       },
       "google": {
-        "label": "Touch Me富士店",
+        "label": "Touch Me富士店【タッチミー】",
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJrw9otUMrGmARJgKg8v6_kF8",
         "review_count": 221,
         "rating": 4.9,
-        "new_reviews_this_month": 0,
-        "place_id": "ChIJrw9otUMrGmARJgKg8v6_kF8"
+        "new_reviews_this_month": 0
       },
       "monthly_trend": [
         {
           "month": "2025-02",
-          "count": 1
-        },
-        {
-          "month": "2026-06",
           "count": 1
         },
         {
@@ -159,16 +153,16 @@
         },
         {
           "month": "2026-12",
-          "count": 2
+          "count": 3
         }
       ],
       "period_summary": {
         "p7": {
-          "reviews": 4,
-          "blogs": 5
+          "reviews": 3,
+          "blogs": 6
         },
         "p30": {
-          "reviews": 20,
+          "reviews": 21,
           "blogs": 27
         },
         "p60": {
@@ -176,8 +170,8 @@
           "blogs": 49
         },
         "p90": {
-          "reviews": 58,
-          "blogs": 68
+          "reviews": 59,
+          "blogs": 69
         },
         "p180": {
           "reviews": 119,
@@ -190,29 +184,27 @@
       },
       "monthly_reviews": {
         "2025-02": 1,
-        "2026-12": 2,
+        "2026-12": 3,
         "2026-11": 27,
         "2026-10": 14,
         "2026-09": 24,
         "2026-08": 24,
-        "2026-07": 27,
-        "2026-06": 1
+        "2026-07": 27
       },
       "monthly_blogs": {
-        "2026-12": 5,
+        "2026-12": 6,
         "2026-11": 27,
         "2026-10": 21,
         "2026-09": 22,
-        "2026-08": 24,
-        "2026-07": 1
+        "2026-08": 24
       },
       "totals": {
-        "review_count": 817,
+        "review_count": 816,
         "weighted_rating": 4.82,
-        "blog_count_total": 535,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 2,
-        "new_reviews_30d": 20,
+        "blog_count_total": 536,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 3,
+        "new_reviews_30d": 21,
         "new_blogs_30d": 27
       },
       "score": 81,
@@ -228,10 +220,10 @@
         "url": "https://beauty.hotpepper.jp/kr/slnH000494565/",
         "review_count": 355,
         "rating": 4.76,
-        "blog_count_total": 574,
-        "blog_count_this_month": 4,
+        "blog_count_total": 575,
+        "blog_count_this_month": 5,
         "new_reviews_this_month": 3,
-        "new_reviews_30d": 19,
+        "new_reviews_30d": 18,
         "new_blogs_30d": 25,
         "available": true
       },
@@ -240,8 +232,7 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJjy9pyNH3G2ARbUkCUHJGYP0",
         "review_count": 184,
         "rating": 4.9,
-        "new_reviews_this_month": 3,
-        "place_id": "ChIJjy9pyNH3G2ARbUkCUHJGYP0"
+        "new_reviews_this_month": 3
       },
       "monthly_trend": [
         {
@@ -287,11 +278,11 @@
       ],
       "period_summary": {
         "p7": {
-          "reviews": 4,
+          "reviews": 3,
           "blogs": 5
         },
         "p30": {
-          "reviews": 19,
+          "reviews": 18,
           "blogs": 25
         },
         "p60": {
@@ -303,7 +294,7 @@
           "blogs": 79
         },
         "p180": {
-          "reviews": 82,
+          "reviews": 81,
           "blogs": 100
         },
         "p365": {
@@ -324,19 +315,19 @@
         "2026-03": 16
       },
       "monthly_blogs": {
-        "2026-12": 4,
+        "2026-12": 5,
         "2026-11": 27,
         "2026-10": 29,
         "2026-09": 24,
-        "2026-08": 16
+        "2026-08": 15
       },
       "totals": {
         "review_count": 539,
         "weighted_rating": 4.81,
-        "blog_count_total": 574,
-        "blog_count_this_month": 4,
+        "blog_count_total": 575,
+        "blog_count_this_month": 5,
         "new_reviews_this_month": 6,
-        "new_reviews_30d": 22,
+        "new_reviews_30d": 21,
         "new_blogs_30d": 25
       },
       "score": 65,
@@ -350,28 +341,23 @@
       "hpb": {
         "salon_name": "KaoKao甲府店",
         "url": "https://beauty.hotpepper.jp/kr/slnH000652811/",
-        "review_count": 285,
+        "review_count": 287,
         "rating": 4.84,
-        "blog_count_total": 313,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 1,
-        "new_reviews_30d": 12,
+        "blog_count_total": 314,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 3,
+        "new_reviews_30d": 14,
         "new_blogs_30d": 27,
         "available": true
       },
       "google": {
-        "label": "小顔矯正コルギ専門店 KaoKao甲府本店",
+        "label": "KaoKao甲府本店",
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJp8kWlv_3G2ARObteUfTXtKM",
         "review_count": 113,
         "rating": 5,
-        "new_reviews_this_month": 1,
-        "place_id": "ChIJp8kWlv_3G2ARObteUfTXtKM"
+        "new_reviews_this_month": 1
       },
       "monthly_trend": [
-        {
-          "month": "2026-06",
-          "count": 2
-        },
         {
           "month": "2026-07",
           "count": 30
@@ -394,25 +380,25 @@
         },
         {
           "month": "2026-12",
-          "count": 1
+          "count": 3
         }
       ],
       "period_summary": {
         "p7": {
-          "reviews": 2,
+          "reviews": 3,
           "blogs": 6
         },
         "p30": {
-          "reviews": 12,
+          "reviews": 14,
           "blogs": 27
         },
         "p60": {
-          "reviews": 36,
+          "reviews": 38,
           "blogs": 54
         },
         "p90": {
-          "reviews": 51,
-          "blogs": 79
+          "reviews": 53,
+          "blogs": 80
         },
         "p180": {
           "reviews": 120,
@@ -425,27 +411,26 @@
       },
       "monthly_reviews": {
         "2026-07": 30,
-        "2026-12": 1,
+        "2026-12": 3,
         "2026-11": 16,
         "2026-10": 20,
         "2026-09": 20,
-        "2026-08": 31,
-        "2026-06": 2
+        "2026-08": 31
       },
       "monthly_blogs": {
-        "2026-12": 5,
+        "2026-12": 6,
         "2026-11": 28,
         "2026-10": 27,
         "2026-09": 25,
-        "2026-08": 15
+        "2026-08": 14
       },
       "totals": {
-        "review_count": 398,
+        "review_count": 400,
         "weighted_rating": 4.89,
-        "blog_count_total": 313,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 2,
-        "new_reviews_30d": 13,
+        "blog_count_total": 314,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 4,
+        "new_reviews_30d": 15,
         "new_blogs_30d": 27
       },
       "score": 56,
@@ -459,11 +444,11 @@
       "hpb": {
         "salon_name": "KaoKao富士店",
         "url": "https://beauty.hotpepper.jp/kr/slnH000748746/",
-        "review_count": 161,
+        "review_count": 162,
         "rating": 4.87,
-        "blog_count_total": 204,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 9,
+        "blog_count_total": 205,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 1,
         "new_reviews_30d": 7,
         "new_blogs_30d": 28,
         "available": true
@@ -473,16 +458,11 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJD_zlmH8rGmAREUkK6yw7qZ0",
         "review_count": 82,
         "rating": 5,
-        "new_reviews_this_month": 0,
-        "place_id": "ChIJD_zlmH8rGmAREUkK6yw7qZ0"
+        "new_reviews_this_month": 0
       },
       "monthly_trend": [
         {
           "month": "2025-04",
-          "count": 1
-        },
-        {
-          "month": "2025-09",
           "count": 1
         },
         {
@@ -536,11 +516,15 @@
         {
           "month": "2026-11",
           "count": 9
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "period_summary": {
         "p7": {
-          "reviews": 0,
+          "reviews": 1,
           "blogs": 6
         },
         "p30": {
@@ -548,24 +532,25 @@
           "blogs": 28
         },
         "p60": {
-          "reviews": 12,
+          "reviews": 13,
           "blogs": 53
         },
         "p90": {
-          "reviews": 16,
-          "blogs": 76
+          "reviews": 17,
+          "blogs": 77
         },
         "p180": {
-          "reviews": 34,
+          "reviews": 35,
           "blogs": 100
         },
         "p365": {
-          "reviews": 82,
+          "reviews": 81,
           "blogs": 100
         }
       },
       "monthly_reviews": {
         "2025-04": 1,
+        "2026-12": 1,
         "2026-11": 9,
         "2026-10": 3,
         "2026-09": 4,
@@ -578,22 +563,21 @@
         "2026-01": 2,
         "2025-12": 16,
         "2025-11": 15,
-        "2025-10": 14,
-        "2025-09": 1
+        "2025-10": 14
       },
       "monthly_blogs": {
-        "2026-12": 5,
+        "2026-12": 6,
         "2026-11": 28,
         "2026-10": 26,
         "2026-09": 24,
-        "2026-08": 17
+        "2026-08": 16
       },
       "totals": {
-        "review_count": 243,
+        "review_count": 244,
         "weighted_rating": 4.91,
-        "blog_count_total": 204,
-        "blog_count_this_month": 5,
-        "new_reviews_this_month": 9,
+        "blog_count_total": 205,
+        "blog_count_this_month": 6,
+        "new_reviews_this_month": 1,
         "new_reviews_30d": 7,
         "new_blogs_30d": 28
       },
@@ -623,8 +607,7 @@
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJX2b9B2QrGmAR6bSYAib6Q0w",
         "review_count": 62,
         "rating": 4.9,
-        "new_reviews_this_month": 0,
-        "place_id": "ChIJX2b9B2QrGmAR6bSYAib6Q0w"
+        "new_reviews_this_month": 0
       },
       "monthly_trend": [],
       "period_summary": {
@@ -669,13 +652,13 @@
     }
   ],
   "company_totals": {
-    "total_reviews": 3108,
-    "total_new_this_month": 24,
-    "total_new_30d": 94,
+    "total_reviews": 3110,
+    "total_new_this_month": 21,
+    "total_new_30d": 97,
     "total_blogs_30d": 134,
     "average_rating": 4.86,
-    "total_blog_this_month": 24,
-    "total_blog_all": 2219,
+    "total_blog_this_month": 29,
+    "total_blog_all": 2224,
     "store_count": 6
   },
   "alerts": [
