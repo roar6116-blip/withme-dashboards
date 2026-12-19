@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "schema_note": "6ブランド店舗単位の集計（広告露出単位）",
-  "generated_at": "2026-12-19T09:46:51.715Z",
+  "generated_at": "2026-12-19T15:17:00.565Z",
   "data_sources": {
     "google": "Places API Text Search（毎時自動取得、実際の反映は数時間おき）",
     "hpb": "前回値を継承（今回の自動取得は失敗）",
@@ -232,9 +232,9 @@
       "google": {
         "label": "Slender Me甲府本店",
         "url": "https://www.google.com/maps/place/?q=place_id:ChIJjy9pyNH3G2ARbUkCUHJGYP0",
-        "review_count": 183,
+        "review_count": 184,
         "rating": 4.9,
-        "new_reviews_this_month": 2,
+        "new_reviews_this_month": 3,
         "place_id": "ChIJjy9pyNH3G2ARbUkCUHJGYP0"
       },
       "monthly_trend": [
@@ -325,12 +325,12 @@
         "2026-08": 3
       },
       "totals": {
-        "review_count": 540,
+        "review_count": 541,
         "weighted_rating": 4.8,
         "blog_count_total": 587,
         "blog_count_this_month": 17,
-        "new_reviews_this_month": 13,
-        "new_reviews_30d": 18,
+        "new_reviews_this_month": 14,
+        "new_reviews_30d": 19,
         "new_blogs_30d": 26
       },
       "score": 65,
@@ -658,9 +658,9 @@
     }
   ],
   "company_totals": {
-    "total_reviews": 3120,
-    "total_new_this_month": 65,
-    "total_new_30d": 91,
+    "total_reviews": 3121,
+    "total_new_this_month": 66,
+    "total_new_30d": 92,
     "total_blogs_30d": 122,
     "average_rating": 4.86,
     "total_blog_this_month": 72,
