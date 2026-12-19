@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T09:46:34.189Z",
-  "asOf": "2026-12-19",
+  "generatedAt": "2026-12-19T15:16:54.162Z",
+  "asOf": "2026-12-20",
   "target": {
     "confirmedRate": 80,
     "visitRate": 80,
@@ -8,24 +8,24 @@
   },
   "periods": {
     "month": {
-      "label": "2026年12月（1日〜19日）",
+      "label": "2026年12月（1日〜20日）",
       "from": "2026-12-01",
-      "to": "2026-12-19"
+      "to": "2026-12-20"
     },
     "ytd": {
-      "label": "2026年 累計（1/1〜12/19）",
+      "label": "2026年 累計（1/1〜12/20）",
       "from": "2026-01-01",
-      "to": "2026-12-19"
+      "to": "2026-12-20"
     },
     "prevMonth": {
-      "label": "2025年12月（1日〜19日）",
+      "label": "2025年12月（1日〜20日）",
       "from": "2025-12-01",
-      "to": "2025-12-19"
+      "to": "2025-12-20"
     },
     "prevYtd": {
-      "label": "2025年 同期（1/1〜12/19）",
+      "label": "2025年 同期（1/1〜12/20）",
       "from": "2025-01-01",
-      "to": "2025-12-19"
+      "to": "2025-12-20"
     }
   },
   "compare": {
@@ -85,7 +85,7 @@
     },
     "coverage": {
       "from": "2025-01-01",
-      "to": "2026-12-19"
+      "to": "2026-12-20"
     },
     "rows": [
       [
@@ -29665,8 +29665,8 @@
         9,
         2,
         1,
-        0,
-        0
+        1,
+        1
       ],
       [
         "2026-11-23",
@@ -29965,8 +29965,8 @@
         10,
         1,
         1,
-        0,
-        0
+        1,
+        1
       ],
       [
         "2026-12-04",
@@ -30425,8 +30425,8 @@
         1,
         3,
         2,
-        1,
-        0
+        2,
+        1
       ],
       [
         "2026-12-16",
@@ -30535,7 +30535,7 @@
         10,
         1,
         1,
-        0,
+        1,
         0
       ],
       [
@@ -30604,41 +30604,41 @@
     "month": {
       "count": 95,
       "confirmed": 62,
-      "visit": 32,
-      "contract": 9,
+      "visit": 35,
+      "contract": 11,
       "confirmedRate": 65.3,
-      "visitRate": 51.6,
-      "bookingToVisitRate": 33.7,
-      "contractRate": 28.1
+      "visitRate": 56.5,
+      "bookingToVisitRate": 36.8,
+      "contractRate": 31.4
     },
     "ytd": {
       "count": 1981,
       "confirmed": 1320,
-      "visit": 1155,
-      "contract": 440,
+      "visit": 1159,
+      "contract": 443,
       "confirmedRate": 66.6,
-      "visitRate": 87.5,
-      "bookingToVisitRate": 58.3,
-      "contractRate": 38.1
+      "visitRate": 87.8,
+      "bookingToVisitRate": 58.5,
+      "contractRate": 38.2
     },
     "prevMonth": {
-      "count": 129,
-      "confirmed": 87,
-      "visit": 73,
-      "contract": 30,
-      "confirmedRate": 67.4,
-      "visitRate": 83.9,
-      "bookingToVisitRate": 56.6,
-      "contractRate": 41.1
+      "count": 132,
+      "confirmed": 90,
+      "visit": 76,
+      "contract": 31,
+      "confirmedRate": 68.2,
+      "visitRate": 84.4,
+      "bookingToVisitRate": 57.6,
+      "contractRate": 40.8
     },
     "prevYtd": {
-      "count": 2043,
-      "confirmed": 1532,
-      "visit": 1275,
-      "contract": 516,
+      "count": 2046,
+      "confirmed": 1535,
+      "visit": 1278,
+      "contract": 517,
       "confirmedRate": 75,
-      "visitRate": 83.2,
-      "bookingToVisitRate": 62.4,
+      "visitRate": 83.3,
+      "bookingToVisitRate": 62.5,
       "contractRate": 40.5
     }
   },
@@ -30650,42 +30650,42 @@
       "month": {
         "count": 7,
         "confirmed": 5,
-        "visit": 2,
-        "contract": 1,
+        "visit": 3,
+        "contract": 2,
         "confirmedRate": 71.4,
-        "visitRate": 40,
-        "bookingToVisitRate": 28.6,
-        "contractRate": 50
+        "visitRate": 60,
+        "bookingToVisitRate": 42.9,
+        "contractRate": 66.7
       },
       "ytd": {
         "count": 405,
         "confirmed": 279,
-        "visit": 264,
-        "contract": 110,
+        "visit": 265,
+        "contract": 111,
         "confirmedRate": 68.9,
-        "visitRate": 94.6,
-        "bookingToVisitRate": 65.2,
-        "contractRate": 41.7
+        "visitRate": 95,
+        "bookingToVisitRate": 65.4,
+        "contractRate": 41.9
       },
       "prevMonth": {
-        "count": 14,
-        "confirmed": 10,
-        "visit": 9,
+        "count": 15,
+        "confirmed": 11,
+        "visit": 10,
         "contract": 3,
-        "confirmedRate": 71.4,
-        "visitRate": 90,
-        "bookingToVisitRate": 64.3,
-        "contractRate": 33.3
+        "confirmedRate": 73.3,
+        "visitRate": 90.9,
+        "bookingToVisitRate": 66.7,
+        "contractRate": 30
       },
       "prevYtd": {
-        "count": 461,
-        "confirmed": 365,
-        "visit": 343,
+        "count": 462,
+        "confirmed": 366,
+        "visit": 344,
         "contract": 133,
         "confirmedRate": 79.2,
         "visitRate": 94,
-        "bookingToVisitRate": 74.4,
-        "contractRate": 38.8
+        "bookingToVisitRate": 74.5,
+        "contractRate": 38.7
       }
     },
     {
@@ -30713,24 +30713,24 @@
         "contractRate": 37
       },
       "prevMonth": {
-        "count": 50,
-        "confirmed": 35,
-        "visit": 29,
-        "contract": 12,
-        "confirmedRate": 70,
-        "visitRate": 82.9,
-        "bookingToVisitRate": 58,
-        "contractRate": 41.4
+        "count": 51,
+        "confirmed": 36,
+        "visit": 30,
+        "contract": 13,
+        "confirmedRate": 70.6,
+        "visitRate": 83.3,
+        "bookingToVisitRate": 58.8,
+        "contractRate": 43.3
       },
       "prevYtd": {
-        "count": 692,
-        "confirmed": 497,
-        "visit": 397,
-        "contract": 176,
-        "confirmedRate": 71.8,
+        "count": 693,
+        "confirmed": 498,
+        "visit": 398,
+        "contract": 177,
+        "confirmedRate": 71.9,
         "visitRate": 79.9,
         "bookingToVisitRate": 57.4,
-        "contractRate": 44.3
+        "contractRate": 44.5
       }
     },
     {
@@ -30740,42 +30740,42 @@
       "month": {
         "count": 45,
         "confirmed": 28,
-        "visit": 15,
-        "contract": 4,
+        "visit": 17,
+        "contract": 5,
         "confirmedRate": 62.2,
-        "visitRate": 53.6,
-        "bookingToVisitRate": 33.3,
-        "contractRate": 26.7
+        "visitRate": 60.7,
+        "bookingToVisitRate": 37.8,
+        "contractRate": 29.4
       },
       "ytd": {
         "count": 812,
         "confirmed": 591,
-        "visit": 475,
-        "contract": 176,
+        "visit": 478,
+        "contract": 178,
         "confirmedRate": 72.8,
-        "visitRate": 80.4,
-        "bookingToVisitRate": 58.5,
-        "contractRate": 37.1
+        "visitRate": 80.9,
+        "bookingToVisitRate": 58.9,
+        "contractRate": 37.2
       },
       "prevMonth": {
-        "count": 65,
-        "confirmed": 42,
-        "visit": 35,
+        "count": 66,
+        "confirmed": 43,
+        "visit": 36,
         "contract": 15,
-        "confirmedRate": 64.6,
-        "visitRate": 83.3,
-        "bookingToVisitRate": 53.8,
-        "contractRate": 42.9
+        "confirmedRate": 65.2,
+        "visitRate": 83.7,
+        "bookingToVisitRate": 54.5,
+        "contractRate": 41.7
       },
       "prevYtd": {
-        "count": 890,
-        "confirmed": 670,
-        "visit": 535,
+        "count": 891,
+        "confirmed": 671,
+        "visit": 536,
         "contract": 207,
         "confirmedRate": 75.3,
         "visitRate": 79.9,
-        "bookingToVisitRate": 60.1,
-        "contractRate": 38.7
+        "bookingToVisitRate": 60.2,
+        "contractRate": 38.6
       }
     }
   ],
@@ -30962,42 +30962,42 @@
       "month": {
         "count": 50,
         "confirmed": 27,
-        "visit": 15,
-        "contract": 3,
+        "visit": 16,
+        "contract": 4,
         "confirmedRate": 54,
-        "visitRate": 55.6,
-        "bookingToVisitRate": 30,
-        "contractRate": 20
+        "visitRate": 59.3,
+        "bookingToVisitRate": 32,
+        "contractRate": 25
       },
       "ytd": {
         "count": 748,
         "confirmed": 441,
-        "visit": 382,
-        "contract": 104,
+        "visit": 383,
+        "contract": 105,
         "confirmedRate": 59,
-        "visitRate": 86.6,
-        "bookingToVisitRate": 51.1,
-        "contractRate": 27.2
+        "visitRate": 86.8,
+        "bookingToVisitRate": 51.2,
+        "contractRate": 27.4
       },
       "prevMonth": {
-        "count": 35,
-        "confirmed": 18,
-        "visit": 15,
+        "count": 36,
+        "confirmed": 19,
+        "visit": 16,
         "contract": 2,
-        "confirmedRate": 51.4,
-        "visitRate": 83.3,
-        "bookingToVisitRate": 42.9,
-        "contractRate": 13.3
+        "confirmedRate": 52.8,
+        "visitRate": 84.2,
+        "bookingToVisitRate": 44.4,
+        "contractRate": 12.5
       },
       "prevYtd": {
-        "count": 516,
-        "confirmed": 348,
-        "visit": 300,
+        "count": 517,
+        "confirmed": 349,
+        "visit": 301,
         "contract": 91,
-        "confirmedRate": 67.4,
+        "confirmedRate": 67.5,
         "visitRate": 86.2,
-        "bookingToVisitRate": 58.1,
-        "contractRate": 30.3
+        "bookingToVisitRate": 58.2,
+        "contractRate": 30.2
       },
       "stores": [
         {
@@ -31094,42 +31094,42 @@
           "month": {
             "count": 25,
             "confirmed": 13,
-            "visit": 8,
-            "contract": 2,
+            "visit": 9,
+            "contract": 3,
             "confirmedRate": 52,
-            "visitRate": 61.5,
-            "bookingToVisitRate": 32,
-            "contractRate": 25
+            "visitRate": 69.2,
+            "bookingToVisitRate": 36,
+            "contractRate": 33.3
           },
           "ytd": {
             "count": 331,
             "confirmed": 211,
-            "visit": 171,
-            "contract": 46,
+            "visit": 172,
+            "contract": 47,
             "confirmedRate": 63.7,
-            "visitRate": 81,
-            "bookingToVisitRate": 51.7,
-            "contractRate": 26.9
+            "visitRate": 81.5,
+            "bookingToVisitRate": 52,
+            "contractRate": 27.3
           },
           "prevMonth": {
-            "count": 18,
-            "confirmed": 8,
-            "visit": 8,
+            "count": 19,
+            "confirmed": 9,
+            "visit": 9,
             "contract": 1,
-            "confirmedRate": 44.4,
+            "confirmedRate": 47.4,
             "visitRate": 100,
-            "bookingToVisitRate": 44.4,
-            "contractRate": 12.5
+            "bookingToVisitRate": 47.4,
+            "contractRate": 11.1
           },
           "prevYtd": {
-            "count": 202,
-            "confirmed": 130,
-            "visit": 118,
+            "count": 203,
+            "confirmed": 131,
+            "visit": 119,
             "contract": 26,
-            "confirmedRate": 64.4,
+            "confirmedRate": 64.5,
             "visitRate": 90.8,
-            "bookingToVisitRate": 58.4,
-            "contractRate": 22
+            "bookingToVisitRate": 58.6,
+            "contractRate": 21.8
           }
         }
       ]
@@ -31334,24 +31334,24 @@
         "contractRate": 46.7
       },
       "prevMonth": {
-        "count": 35,
-        "confirmed": 22,
-        "visit": 20,
-        "contract": 5,
-        "confirmedRate": 62.9,
-        "visitRate": 90.9,
-        "bookingToVisitRate": 57.1,
-        "contractRate": 25
+        "count": 36,
+        "confirmed": 23,
+        "visit": 21,
+        "contract": 6,
+        "confirmedRate": 63.9,
+        "visitRate": 91.3,
+        "bookingToVisitRate": 58.3,
+        "contractRate": 28.6
       },
       "prevYtd": {
-        "count": 519,
-        "confirmed": 304,
-        "visit": 235,
-        "contract": 114,
-        "confirmedRate": 58.6,
-        "visitRate": 77.3,
-        "bookingToVisitRate": 45.3,
-        "contractRate": 48.5
+        "count": 520,
+        "confirmed": 305,
+        "visit": 236,
+        "contract": 115,
+        "confirmedRate": 58.7,
+        "visitRate": 77.4,
+        "bookingToVisitRate": 45.4,
+        "contractRate": 48.7
       },
       "stores": [
         {
@@ -31422,24 +31422,24 @@
             "contractRate": 52
           },
           "prevMonth": {
-            "count": 15,
-            "confirmed": 9,
-            "visit": 8,
-            "contract": 1,
-            "confirmedRate": 60,
-            "visitRate": 88.9,
-            "bookingToVisitRate": 53.3,
-            "contractRate": 12.5
+            "count": 16,
+            "confirmed": 10,
+            "visit": 9,
+            "contract": 2,
+            "confirmedRate": 62.5,
+            "visitRate": 90,
+            "bookingToVisitRate": 56.3,
+            "contractRate": 22.2
           },
           "prevYtd": {
-            "count": 196,
-            "confirmed": 111,
-            "visit": 87,
-            "contract": 39,
-            "confirmedRate": 56.6,
-            "visitRate": 78.4,
-            "bookingToVisitRate": 44.4,
-            "contractRate": 44.8
+            "count": 197,
+            "confirmed": 112,
+            "visit": 88,
+            "contract": 40,
+            "confirmedRate": 56.9,
+            "visitRate": 78.6,
+            "bookingToVisitRate": 44.7,
+            "contractRate": 45.5
           }
         },
         {
@@ -31688,24 +31688,24 @@
         "contractRate": 57.1
       },
       "prevMonth": {
-        "count": 6,
-        "confirmed": 6,
-        "visit": 5,
+        "count": 7,
+        "confirmed": 7,
+        "visit": 6,
         "contract": 3,
         "confirmedRate": 100,
-        "visitRate": 83.3,
-        "bookingToVisitRate": 83.3,
-        "contractRate": 60
+        "visitRate": 85.7,
+        "bookingToVisitRate": 85.7,
+        "contractRate": 50
       },
       "prevYtd": {
-        "count": 61,
-        "confirmed": 61,
-        "visit": 51,
+        "count": 62,
+        "confirmed": 62,
+        "visit": 52,
         "contract": 24,
         "confirmedRate": 100,
-        "visitRate": 83.6,
-        "bookingToVisitRate": 83.6,
-        "contractRate": 47.1
+        "visitRate": 83.9,
+        "bookingToVisitRate": 83.9,
+        "contractRate": 46.2
       },
       "stores": [
         {
@@ -31732,24 +31732,24 @@
             "contractRate": null
           },
           "prevMonth": {
-            "count": 0,
-            "confirmed": 0,
-            "visit": 0,
+            "count": 1,
+            "confirmed": 1,
+            "visit": 1,
             "contract": 0,
-            "confirmedRate": null,
-            "visitRate": null,
-            "bookingToVisitRate": null,
-            "contractRate": null
+            "confirmedRate": 100,
+            "visitRate": 100,
+            "bookingToVisitRate": 100,
+            "contractRate": 0
           },
           "prevYtd": {
-            "count": 4,
-            "confirmed": 4,
-            "visit": 4,
+            "count": 5,
+            "confirmed": 5,
+            "visit": 5,
             "contract": 3,
             "confirmedRate": 100,
             "visitRate": 100,
             "bookingToVisitRate": 100,
-            "contractRate": 75
+            "contractRate": 60
           }
         },
         {
@@ -32388,12 +32388,12 @@
       "ytd": {
         "count": 69,
         "confirmed": 35,
-        "visit": 30,
-        "contract": 14,
+        "visit": 31,
+        "contract": 15,
         "confirmedRate": 50.7,
-        "visitRate": 85.7,
-        "bookingToVisitRate": 43.5,
-        "contractRate": 46.7
+        "visitRate": 88.6,
+        "bookingToVisitRate": 44.9,
+        "contractRate": 48.4
       },
       "prevMonth": {
         "count": 0,
@@ -32520,12 +32520,12 @@
           "ytd": {
             "count": 21,
             "confirmed": 12,
-            "visit": 7,
-            "contract": 5,
+            "visit": 8,
+            "contract": 6,
             "confirmedRate": 57.1,
-            "visitRate": 58.3,
-            "bookingToVisitRate": 33.3,
-            "contractRate": 71.4
+            "visitRate": 66.7,
+            "bookingToVisitRate": 38.1,
+            "contractRate": 75
           },
           "prevMonth": {
             "count": 0,
@@ -32555,22 +32555,22 @@
       "month": {
         "count": 3,
         "confirmed": 2,
-        "visit": 0,
-        "contract": 0,
+        "visit": 2,
+        "contract": 1,
         "confirmedRate": 66.7,
-        "visitRate": 0,
-        "bookingToVisitRate": 0,
-        "contractRate": null
+        "visitRate": 100,
+        "bookingToVisitRate": 66.7,
+        "contractRate": 50
       },
       "ytd": {
         "count": 14,
         "confirmed": 10,
-        "visit": 8,
-        "contract": 3,
+        "visit": 10,
+        "contract": 4,
         "confirmedRate": 71.4,
-        "visitRate": 80,
-        "bookingToVisitRate": 57.1,
-        "contractRate": 37.5
+        "visitRate": 100,
+        "bookingToVisitRate": 71.4,
+        "contractRate": 40
       },
       "prevMonth": {
         "count": 0,
@@ -32599,22 +32599,22 @@
           "month": {
             "count": 1,
             "confirmed": 1,
-            "visit": 0,
-            "contract": 0,
+            "visit": 1,
+            "contract": 1,
             "confirmedRate": 100,
-            "visitRate": 0,
-            "bookingToVisitRate": 0,
-            "contractRate": null
+            "visitRate": 100,
+            "bookingToVisitRate": 100,
+            "contractRate": 100
           },
           "ytd": {
             "count": 6,
             "confirmed": 5,
-            "visit": 4,
-            "contract": 1,
+            "visit": 5,
+            "contract": 2,
             "confirmedRate": 83.3,
-            "visitRate": 80,
-            "bookingToVisitRate": 66.7,
-            "contractRate": 25
+            "visitRate": 100,
+            "bookingToVisitRate": 83.3,
+            "contractRate": 40
           },
           "prevMonth": {
             "count": 0,
@@ -32687,22 +32687,22 @@
           "month": {
             "count": 2,
             "confirmed": 1,
-            "visit": 0,
+            "visit": 1,
             "contract": 0,
             "confirmedRate": 50,
-            "visitRate": 0,
-            "bookingToVisitRate": 0,
-            "contractRate": null
+            "visitRate": 100,
+            "bookingToVisitRate": 50,
+            "contractRate": 0
           },
           "ytd": {
             "count": 8,
             "confirmed": 5,
-            "visit": 4,
+            "visit": 5,
             "contract": 2,
             "confirmedRate": 62.5,
-            "visitRate": 80,
-            "bookingToVisitRate": 50,
-            "contractRate": 50
+            "visitRate": 100,
+            "bookingToVisitRate": 62.5,
+            "contractRate": 40
           },
           "prevMonth": {
             "count": 0,
@@ -32920,42 +32920,42 @@
             "month": {
               "count": 7,
               "confirmed": 5,
-              "visit": 2,
-              "contract": 1,
+              "visit": 3,
+              "contract": 2,
               "confirmedRate": 71.4,
-              "visitRate": 40,
-              "bookingToVisitRate": 28.6,
-              "contractRate": 50
+              "visitRate": 60,
+              "bookingToVisitRate": 42.9,
+              "contractRate": 66.7
             },
             "ytd": {
               "count": 404,
               "confirmed": 278,
-              "visit": 263,
-              "contract": 109,
+              "visit": 264,
+              "contract": 110,
               "confirmedRate": 68.8,
-              "visitRate": 94.6,
-              "bookingToVisitRate": 65.1,
-              "contractRate": 41.4
+              "visitRate": 95,
+              "bookingToVisitRate": 65.3,
+              "contractRate": 41.7
             },
             "prevMonth": {
-              "count": 14,
-              "confirmed": 10,
-              "visit": 9,
+              "count": 15,
+              "confirmed": 11,
+              "visit": 10,
               "contract": 3,
-              "confirmedRate": 71.4,
-              "visitRate": 90,
-              "bookingToVisitRate": 64.3,
-              "contractRate": 33.3
+              "confirmedRate": 73.3,
+              "visitRate": 90.9,
+              "bookingToVisitRate": 66.7,
+              "contractRate": 30
             },
             "prevYtd": {
-              "count": 461,
-              "confirmed": 365,
-              "visit": 343,
+              "count": 462,
+              "confirmed": 366,
+              "visit": 344,
               "contract": 133,
               "confirmedRate": 79.2,
               "visitRate": 94,
-              "bookingToVisitRate": 74.4,
-              "contractRate": 38.8
+              "bookingToVisitRate": 74.5,
+              "contractRate": 38.7
             }
           },
           "脱毛": {
@@ -33047,42 +33047,42 @@
           "month": {
             "count": 7,
             "confirmed": 5,
-            "visit": 2,
-            "contract": 1,
+            "visit": 3,
+            "contract": 2,
             "confirmedRate": 71.4,
-            "visitRate": 40,
-            "bookingToVisitRate": 28.6,
-            "contractRate": 50
+            "visitRate": 60,
+            "bookingToVisitRate": 42.9,
+            "contractRate": 66.7
           },
           "ytd": {
             "count": 405,
             "confirmed": 279,
-            "visit": 264,
-            "contract": 110,
+            "visit": 265,
+            "contract": 111,
             "confirmedRate": 68.9,
-            "visitRate": 94.6,
-            "bookingToVisitRate": 65.2,
-            "contractRate": 41.7
+            "visitRate": 95,
+            "bookingToVisitRate": 65.4,
+            "contractRate": 41.9
           },
           "prevMonth": {
-            "count": 14,
-            "confirmed": 10,
-            "visit": 9,
+            "count": 15,
+            "confirmed": 11,
+            "visit": 10,
             "contract": 3,
-            "confirmedRate": 71.4,
-            "visitRate": 90,
-            "bookingToVisitRate": 64.3,
-            "contractRate": 33.3
+            "confirmedRate": 73.3,
+            "visitRate": 90.9,
+            "bookingToVisitRate": 66.7,
+            "contractRate": 30
           },
           "prevYtd": {
-            "count": 461,
-            "confirmed": 365,
-            "visit": 343,
+            "count": 462,
+            "confirmed": 366,
+            "visit": 344,
             "contract": 133,
             "confirmedRate": 79.2,
             "visitRate": 94,
-            "bookingToVisitRate": 74.4,
-            "contractRate": 38.8
+            "bookingToVisitRate": 74.5,
+            "contractRate": 38.7
           }
         }
       },
@@ -33154,24 +33154,24 @@
               "contractRate": 51.9
             },
             "prevMonth": {
-              "count": 27,
-              "confirmed": 19,
-              "visit": 16,
-              "contract": 6,
-              "confirmedRate": 70.4,
-              "visitRate": 84.2,
-              "bookingToVisitRate": 59.3,
-              "contractRate": 37.5
+              "count": 28,
+              "confirmed": 20,
+              "visit": 17,
+              "contract": 7,
+              "confirmedRate": 71.4,
+              "visitRate": 85,
+              "bookingToVisitRate": 60.7,
+              "contractRate": 41.2
             },
             "prevYtd": {
-              "count": 427,
-              "confirmed": 304,
-              "visit": 247,
-              "contract": 135,
-              "confirmedRate": 71.2,
+              "count": 428,
+              "confirmed": 305,
+              "visit": 248,
+              "contract": 136,
+              "confirmedRate": 71.3,
               "visitRate": 81.3,
-              "bookingToVisitRate": 57.8,
-              "contractRate": 54.7
+              "bookingToVisitRate": 57.9,
+              "contractRate": 54.8
             }
           },
           "フェイシャル": {
@@ -33239,24 +33239,24 @@
             "contractRate": 37
           },
           "prevMonth": {
-            "count": 50,
-            "confirmed": 35,
-            "visit": 29,
-            "contract": 12,
-            "confirmedRate": 70,
-            "visitRate": 82.9,
-            "bookingToVisitRate": 58,
-            "contractRate": 41.4
+            "count": 51,
+            "confirmed": 36,
+            "visit": 30,
+            "contract": 13,
+            "confirmedRate": 70.6,
+            "visitRate": 83.3,
+            "bookingToVisitRate": 58.8,
+            "contractRate": 43.3
           },
           "prevYtd": {
-            "count": 692,
-            "confirmed": 497,
-            "visit": 397,
-            "contract": 176,
-            "confirmedRate": 71.8,
+            "count": 693,
+            "confirmed": 498,
+            "visit": 398,
+            "contract": 177,
+            "confirmedRate": 71.9,
             "visitRate": 79.9,
             "bookingToVisitRate": 57.4,
-            "contractRate": 44.3
+            "contractRate": 44.5
           }
         }
       },
@@ -33268,22 +33268,22 @@
             "month": {
               "count": 10,
               "confirmed": 4,
-              "visit": 2,
+              "visit": 3,
               "contract": 1,
               "confirmedRate": 40,
-              "visitRate": 50,
-              "bookingToVisitRate": 20,
-              "contractRate": 50
+              "visitRate": 75,
+              "bookingToVisitRate": 30,
+              "contractRate": 33.3
             },
             "ytd": {
               "count": 199,
               "confirmed": 122,
-              "visit": 107,
+              "visit": 108,
               "contract": 45,
               "confirmedRate": 61.3,
-              "visitRate": 87.7,
-              "bookingToVisitRate": 53.8,
-              "contractRate": 42.1
+              "visitRate": 88.5,
+              "bookingToVisitRate": 54.3,
+              "contractRate": 41.7
             },
             "prevMonth": {
               "count": 15,
@@ -33320,12 +33320,12 @@
             "ytd": {
               "count": 254,
               "confirmed": 176,
-              "visit": 131,
-              "contract": 53,
+              "visit": 132,
+              "contract": 54,
               "confirmedRate": 69.3,
-              "visitRate": 74.4,
-              "bookingToVisitRate": 51.6,
-              "contractRate": 40.5
+              "visitRate": 75,
+              "bookingToVisitRate": 52,
+              "contractRate": 40.9
             },
             "prevMonth": {
               "count": 21,
@@ -33352,42 +33352,42 @@
             "month": {
               "count": 27,
               "confirmed": 19,
-              "visit": 10,
-              "contract": 2,
+              "visit": 11,
+              "contract": 3,
               "confirmedRate": 70.4,
-              "visitRate": 52.6,
-              "bookingToVisitRate": 37,
-              "contractRate": 20
+              "visitRate": 57.9,
+              "bookingToVisitRate": 40.7,
+              "contractRate": 27.3
             },
             "ytd": {
               "count": 359,
               "confirmed": 293,
-              "visit": 237,
-              "contract": 78,
+              "visit": 238,
+              "contract": 79,
               "confirmedRate": 81.6,
-              "visitRate": 80.9,
-              "bookingToVisitRate": 66,
-              "contractRate": 32.9
+              "visitRate": 81.2,
+              "bookingToVisitRate": 66.3,
+              "contractRate": 33.2
             },
             "prevMonth": {
-              "count": 29,
-              "confirmed": 22,
-              "visit": 19,
+              "count": 30,
+              "confirmed": 23,
+              "visit": 20,
               "contract": 9,
-              "confirmedRate": 75.9,
-              "visitRate": 86.4,
-              "bookingToVisitRate": 65.5,
-              "contractRate": 47.4
+              "confirmedRate": 76.7,
+              "visitRate": 87,
+              "bookingToVisitRate": 66.7,
+              "contractRate": 45
             },
             "prevYtd": {
-              "count": 169,
-              "confirmed": 152,
-              "visit": 127,
+              "count": 170,
+              "confirmed": 153,
+              "visit": 128,
               "contract": 43,
-              "confirmedRate": 89.9,
-              "visitRate": 83.6,
-              "bookingToVisitRate": 75.1,
-              "contractRate": 33.9
+              "confirmedRate": 90,
+              "visitRate": 83.7,
+              "bookingToVisitRate": 75.3,
+              "contractRate": 33.6
             }
           }
         },
@@ -33395,42 +33395,42 @@
           "month": {
             "count": 45,
             "confirmed": 28,
-            "visit": 15,
-            "contract": 4,
+            "visit": 17,
+            "contract": 5,
             "confirmedRate": 62.2,
-            "visitRate": 53.6,
-            "bookingToVisitRate": 33.3,
-            "contractRate": 26.7
+            "visitRate": 60.7,
+            "bookingToVisitRate": 37.8,
+            "contractRate": 29.4
           },
           "ytd": {
             "count": 812,
             "confirmed": 591,
-            "visit": 475,
-            "contract": 176,
+            "visit": 478,
+            "contract": 178,
             "confirmedRate": 72.8,
-            "visitRate": 80.4,
-            "bookingToVisitRate": 58.5,
-            "contractRate": 37.1
+            "visitRate": 80.9,
+            "bookingToVisitRate": 58.9,
+            "contractRate": 37.2
           },
           "prevMonth": {
-            "count": 65,
-            "confirmed": 42,
-            "visit": 35,
+            "count": 66,
+            "confirmed": 43,
+            "visit": 36,
             "contract": 15,
-            "confirmedRate": 64.6,
-            "visitRate": 83.3,
-            "bookingToVisitRate": 53.8,
-            "contractRate": 42.9
+            "confirmedRate": 65.2,
+            "visitRate": 83.7,
+            "bookingToVisitRate": 54.5,
+            "contractRate": 41.7
           },
           "prevYtd": {
-            "count": 890,
-            "confirmed": 670,
-            "visit": 535,
+            "count": 891,
+            "confirmed": 671,
+            "visit": 536,
             "contract": 207,
             "confirmedRate": 75.3,
             "visitRate": 79.9,
-            "bookingToVisitRate": 60.1,
-            "contractRate": 38.7
+            "bookingToVisitRate": 60.2,
+            "contractRate": 38.6
           }
         }
       }
