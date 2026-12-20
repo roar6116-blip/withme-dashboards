@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:40:57.294Z",
+  "generatedAt": "2026-12-20T01:34:54.612Z",
   "asOf": "2026-12-20",
   "target": {
     "confirmedRate": 80,
@@ -81,7 +81,7 @@
     ],
     "dataRange": {
       "from": "2025-01-02",
-      "to": "2026-12-19"
+      "to": "2026-12-20"
     },
     "coverage": {
       "from": "2025-01-01",
@@ -30426,7 +30426,7 @@
         3,
         2,
         2,
-        1
+        0
       ],
       [
         "2026-12-16",
@@ -30597,29 +30597,59 @@
         1,
         0,
         0
+      ],
+      [
+        "2026-12-19",
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        "2026-12-19",
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-20",
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
       ]
     ]
   },
   "total": {
     "month": {
-      "count": 95,
-      "confirmed": 62,
+      "count": 99,
+      "confirmed": 64,
       "visit": 35,
-      "contract": 11,
-      "confirmedRate": 65.3,
-      "visitRate": 56.5,
-      "bookingToVisitRate": 36.8,
-      "contractRate": 31.4
+      "contract": 10,
+      "confirmedRate": 64.6,
+      "visitRate": 54.7,
+      "bookingToVisitRate": 35.4,
+      "contractRate": 28.6
     },
     "ytd": {
-      "count": 1981,
-      "confirmed": 1320,
+      "count": 1985,
+      "confirmed": 1322,
       "visit": 1159,
-      "contract": 443,
+      "contract": 442,
       "confirmedRate": 66.6,
-      "visitRate": 87.8,
-      "bookingToVisitRate": 58.5,
-      "contractRate": 38.2
+      "visitRate": 87.7,
+      "bookingToVisitRate": 58.4,
+      "contractRate": 38.1
     },
     "prevMonth": {
       "count": 132,
@@ -30648,23 +30678,23 @@
       "name": "SlenderMe甲府店",
       "nameEn": "Slender Me · Kofu",
       "month": {
-        "count": 7,
-        "confirmed": 5,
+        "count": 10,
+        "confirmed": 7,
         "visit": 3,
         "contract": 2,
-        "confirmedRate": 71.4,
-        "visitRate": 60,
-        "bookingToVisitRate": 42.9,
+        "confirmedRate": 70,
+        "visitRate": 42.9,
+        "bookingToVisitRate": 30,
         "contractRate": 66.7
       },
       "ytd": {
-        "count": 405,
-        "confirmed": 279,
+        "count": 408,
+        "confirmed": 281,
         "visit": 265,
         "contract": 111,
         "confirmedRate": 68.9,
-        "visitRate": 95,
-        "bookingToVisitRate": 65.4,
+        "visitRate": 94.3,
+        "bookingToVisitRate": 65,
         "contractRate": 41.9
       },
       "prevMonth": {
@@ -30693,23 +30723,23 @@
       "name": "TouchMe甲府昭和店",
       "nameEn": "Touch Me · Kofu Showa",
       "month": {
-        "count": 43,
+        "count": 44,
         "confirmed": 29,
         "visit": 15,
         "contract": 4,
-        "confirmedRate": 67.4,
+        "confirmedRate": 65.9,
         "visitRate": 51.7,
-        "bookingToVisitRate": 34.9,
+        "bookingToVisitRate": 34.1,
         "contractRate": 26.7
       },
       "ytd": {
-        "count": 764,
+        "count": 765,
         "confirmed": 450,
         "visit": 416,
         "contract": 154,
-        "confirmedRate": 58.9,
+        "confirmedRate": 58.8,
         "visitRate": 92.4,
-        "bookingToVisitRate": 54.5,
+        "bookingToVisitRate": 54.4,
         "contractRate": 37
       },
       "prevMonth": {
@@ -30741,21 +30771,21 @@
         "count": 45,
         "confirmed": 28,
         "visit": 17,
-        "contract": 5,
+        "contract": 4,
         "confirmedRate": 62.2,
         "visitRate": 60.7,
         "bookingToVisitRate": 37.8,
-        "contractRate": 29.4
+        "contractRate": 23.5
       },
       "ytd": {
         "count": 812,
         "confirmed": 591,
         "visit": 478,
-        "contract": 178,
+        "contract": 177,
         "confirmedRate": 72.8,
         "visitRate": 80.9,
         "bookingToVisitRate": 58.9,
-        "contractRate": 37.2
+        "contractRate": 37
       },
       "prevMonth": {
         "count": 66,
@@ -30783,23 +30813,23 @@
     {
       "name": "HPB",
       "month": {
-        "count": 31,
-        "confirmed": 24,
+        "count": 34,
+        "confirmed": 26,
         "visit": 13,
         "contract": 4,
-        "confirmedRate": 77.4,
-        "visitRate": 54.2,
-        "bookingToVisitRate": 41.9,
+        "confirmedRate": 76.5,
+        "visitRate": 50,
+        "bookingToVisitRate": 38.2,
         "contractRate": 30.8
       },
       "ytd": {
-        "count": 679,
-        "confirmed": 535,
+        "count": 682,
+        "confirmed": 537,
         "visit": 480,
         "contract": 189,
-        "confirmedRate": 78.8,
-        "visitRate": 89.7,
-        "bookingToVisitRate": 70.7,
+        "confirmedRate": 78.7,
+        "visitRate": 89.4,
+        "bookingToVisitRate": 70.4,
         "contractRate": 39.4
       },
       "prevMonth": {
@@ -30827,23 +30857,23 @@
           "code": "sm-kofu",
           "name": "SlenderMe甲府店",
           "month": {
-            "count": 1,
-            "confirmed": 1,
+            "count": 3,
+            "confirmed": 3,
             "visit": 1,
             "contract": 1,
             "confirmedRate": 100,
-            "visitRate": 100,
-            "bookingToVisitRate": 100,
+            "visitRate": 33.3,
+            "bookingToVisitRate": 33.3,
             "contractRate": 100
           },
           "ytd": {
-            "count": 186,
-            "confirmed": 154,
+            "count": 188,
+            "confirmed": 156,
             "visit": 149,
             "contract": 69,
-            "confirmedRate": 82.8,
-            "visitRate": 96.8,
-            "bookingToVisitRate": 80.1,
+            "confirmedRate": 83,
+            "visitRate": 95.5,
+            "bookingToVisitRate": 79.3,
             "contractRate": 46.3
           },
           "prevMonth": {
@@ -30871,23 +30901,23 @@
           "code": "tm-kofu",
           "name": "TouchMe甲府昭和店",
           "month": {
-            "count": 17,
+            "count": 18,
             "confirmed": 14,
             "visit": 7,
             "contract": 2,
-            "confirmedRate": 82.4,
+            "confirmedRate": 77.8,
             "visitRate": 50,
-            "bookingToVisitRate": 41.2,
+            "bookingToVisitRate": 38.9,
             "contractRate": 28.6
           },
           "ytd": {
-            "count": 265,
+            "count": 266,
             "confirmed": 174,
             "visit": 166,
             "contract": 59,
-            "confirmedRate": 65.7,
+            "confirmedRate": 65.4,
             "visitRate": 95.4,
-            "bookingToVisitRate": 62.6,
+            "bookingToVisitRate": 62.4,
             "contractRate": 35.5
           },
           "prevMonth": {
@@ -30960,24 +30990,24 @@
     {
       "name": "インスタ広告",
       "month": {
-        "count": 50,
+        "count": 51,
         "confirmed": 27,
         "visit": 16,
-        "contract": 4,
-        "confirmedRate": 54,
+        "contract": 3,
+        "confirmedRate": 52.9,
         "visitRate": 59.3,
-        "bookingToVisitRate": 32,
-        "contractRate": 25
+        "bookingToVisitRate": 31.4,
+        "contractRate": 18.8
       },
       "ytd": {
-        "count": 748,
+        "count": 749,
         "confirmed": 441,
         "visit": 383,
-        "contract": 105,
-        "confirmedRate": 59,
+        "contract": 104,
+        "confirmedRate": 58.9,
         "visitRate": 86.8,
-        "bookingToVisitRate": 51.2,
-        "contractRate": 27.4
+        "bookingToVisitRate": 51.1,
+        "contractRate": 27.2
       },
       "prevMonth": {
         "count": 36,
@@ -31004,23 +31034,23 @@
           "code": "sm-kofu",
           "name": "SlenderMe甲府店",
           "month": {
-            "count": 3,
+            "count": 4,
             "confirmed": 2,
             "visit": 1,
             "contract": 0,
-            "confirmedRate": 66.7,
+            "confirmedRate": 50,
             "visitRate": 50,
-            "bookingToVisitRate": 33.3,
+            "bookingToVisitRate": 25,
             "contractRate": 0
           },
           "ytd": {
-            "count": 137,
+            "count": 138,
             "confirmed": 75,
             "visit": 69,
             "contract": 21,
-            "confirmedRate": 54.7,
+            "confirmedRate": 54.3,
             "visitRate": 92,
-            "bookingToVisitRate": 50.4,
+            "bookingToVisitRate": 50,
             "contractRate": 30.4
           },
           "prevMonth": {
@@ -31095,21 +31125,21 @@
             "count": 25,
             "confirmed": 13,
             "visit": 9,
-            "contract": 3,
+            "contract": 2,
             "confirmedRate": 52,
             "visitRate": 69.2,
             "bookingToVisitRate": 36,
-            "contractRate": 33.3
+            "contractRate": 22.2
           },
           "ytd": {
             "count": 331,
             "confirmed": 211,
             "visit": 172,
-            "contract": 47,
+            "contract": 46,
             "confirmedRate": 63.7,
             "visitRate": 81.5,
             "bookingToVisitRate": 52,
-            "contractRate": 27.3
+            "contractRate": 26.7
           },
           "prevMonth": {
             "count": 19,
@@ -32918,23 +32948,23 @@
         "menus": {
           "痩身": {
             "month": {
-              "count": 7,
-              "confirmed": 5,
+              "count": 10,
+              "confirmed": 7,
               "visit": 3,
               "contract": 2,
-              "confirmedRate": 71.4,
-              "visitRate": 60,
-              "bookingToVisitRate": 42.9,
+              "confirmedRate": 70,
+              "visitRate": 42.9,
+              "bookingToVisitRate": 30,
               "contractRate": 66.7
             },
             "ytd": {
-              "count": 404,
-              "confirmed": 278,
+              "count": 407,
+              "confirmed": 280,
               "visit": 264,
               "contract": 110,
               "confirmedRate": 68.8,
-              "visitRate": 95,
-              "bookingToVisitRate": 65.3,
+              "visitRate": 94.3,
+              "bookingToVisitRate": 64.9,
               "contractRate": 41.7
             },
             "prevMonth": {
@@ -33045,23 +33075,23 @@
         },
         "total": {
           "month": {
-            "count": 7,
-            "confirmed": 5,
+            "count": 10,
+            "confirmed": 7,
             "visit": 3,
             "contract": 2,
-            "confirmedRate": 71.4,
-            "visitRate": 60,
-            "bookingToVisitRate": 42.9,
+            "confirmedRate": 70,
+            "visitRate": 42.9,
+            "bookingToVisitRate": 30,
             "contractRate": 66.7
           },
           "ytd": {
-            "count": 405,
-            "confirmed": 279,
+            "count": 408,
+            "confirmed": 281,
             "visit": 265,
             "contract": 111,
             "confirmedRate": 68.9,
-            "visitRate": 95,
-            "bookingToVisitRate": 65.4,
+            "visitRate": 94.3,
+            "bookingToVisitRate": 65,
             "contractRate": 41.9
           },
           "prevMonth": {
@@ -33176,23 +33206,23 @@
           },
           "フェイシャル": {
             "month": {
-              "count": 38,
+              "count": 39,
               "confirmed": 25,
               "visit": 13,
               "contract": 3,
-              "confirmedRate": 65.8,
+              "confirmedRate": 64.1,
               "visitRate": 52,
-              "bookingToVisitRate": 34.2,
+              "bookingToVisitRate": 33.3,
               "contractRate": 23.1
             },
             "ytd": {
-              "count": 459,
+              "count": 460,
               "confirmed": 272,
               "visit": 254,
               "contract": 70,
-              "confirmedRate": 59.3,
+              "confirmedRate": 59.1,
               "visitRate": 93.4,
-              "bookingToVisitRate": 55.3,
+              "bookingToVisitRate": 55.2,
               "contractRate": 27.6
             },
             "prevMonth": {
@@ -33219,23 +33249,23 @@
         },
         "total": {
           "month": {
-            "count": 43,
+            "count": 44,
             "confirmed": 29,
             "visit": 15,
             "contract": 4,
-            "confirmedRate": 67.4,
+            "confirmedRate": 65.9,
             "visitRate": 51.7,
-            "bookingToVisitRate": 34.9,
+            "bookingToVisitRate": 34.1,
             "contractRate": 26.7
           },
           "ytd": {
-            "count": 764,
+            "count": 765,
             "confirmed": 450,
             "visit": 416,
             "contract": 154,
-            "confirmedRate": 58.9,
+            "confirmedRate": 58.8,
             "visitRate": 92.4,
-            "bookingToVisitRate": 54.5,
+            "bookingToVisitRate": 54.4,
             "contractRate": 37
           },
           "prevMonth": {
@@ -33353,21 +33383,21 @@
               "count": 27,
               "confirmed": 19,
               "visit": 11,
-              "contract": 3,
+              "contract": 2,
               "confirmedRate": 70.4,
               "visitRate": 57.9,
               "bookingToVisitRate": 40.7,
-              "contractRate": 27.3
+              "contractRate": 18.2
             },
             "ytd": {
               "count": 359,
               "confirmed": 293,
               "visit": 238,
-              "contract": 79,
+              "contract": 78,
               "confirmedRate": 81.6,
               "visitRate": 81.2,
               "bookingToVisitRate": 66.3,
-              "contractRate": 33.2
+              "contractRate": 32.8
             },
             "prevMonth": {
               "count": 30,
@@ -33396,21 +33426,21 @@
             "count": 45,
             "confirmed": 28,
             "visit": 17,
-            "contract": 5,
+            "contract": 4,
             "confirmedRate": 62.2,
             "visitRate": 60.7,
             "bookingToVisitRate": 37.8,
-            "contractRate": 29.4
+            "contractRate": 23.5
           },
           "ytd": {
             "count": 812,
             "confirmed": 591,
             "visit": 478,
-            "contract": 178,
+            "contract": 177,
             "confirmedRate": 72.8,
             "visitRate": 80.9,
             "bookingToVisitRate": 58.9,
-            "contractRate": 37.2
+            "contractRate": 37
           },
           "prevMonth": {
             "count": 66,
@@ -33440,7 +33470,7 @@
     "current": [
       {
         "name": "【WithMe】新規予約管理DB / 予約明細",
-        "rows": 1981
+        "rows": 1985
       }
     ],
     "prev": [
